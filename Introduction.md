@@ -1,0 +1,3 @@
+_Hey Programmers I am Shaan and this repo is going to be very useful for your showing your programming skills on the mentioned projects and if you are a beginner and don't know where to start we got you roadmaps too for most of the used language I hope most of you are using this language and if your programming language is not there you can add an issue and we will bring back your language soon_
+
+**Have a good life Ahead**
